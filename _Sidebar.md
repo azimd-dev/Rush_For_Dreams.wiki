@@ -8,6 +8,7 @@
 3. [[Ajouter ses produits|Lecon-3-Produits]]
 4. [[Design et confiance|Lecon-4-Design-et-confiance]]
 5. [[Paiements, livraison, taxes|Lecon-5-Paiements-livraison-taxes]]
+6. [[Pages légales|Lecon-6-Pages-legales]]
 
 **Les outils**
 - [[📖 Lexique|Lexique]]
