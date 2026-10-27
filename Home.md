@@ -18,7 +18,8 @@ Ce cours t'emmène de « je n'ai rien » à « ma boutique est en ligne et je pe
    Construire une boutique claire et rassurante.
 5. [[Paiements, livraison, taxes|Lecon-5-Paiements-livraison-taxes]]
    Encaisser, livrer, comprendre la TVA et le droit de rétractation.
-6. Pages légales *(bientôt)*
+6. [[Pages légales|Lecon-6-Pages-legales]]
+   Mentions légales, CGV, retours, confidentialité et cookies.
 7. Tester et lancer *(bientôt)*
 8. Trouver des clients *(bientôt)*
 
