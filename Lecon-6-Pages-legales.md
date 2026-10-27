@@ -264,6 +264,6 @@ Les garanties légales de conformité s'appliquent. En cas de défaut, contacte-
 <li><a href="https://www.journaldunet.com/retail/1139326-belgique-loi-e-commerce/">Nouvelles règles e-commerce en Belgique : bouton de commande et rétractation (Journal du Net)</a></li>
 </ul>
 <hr>
-<p>⬅️ [[5 · Paiements, livraison, taxes|Lecon-5-Paiements-livraison-taxes]] · ➡️ Prochaine leçon : 7 · Tester et lancer <em>(bientôt)</em></p></body></html><!--EndFragment-->
+<p>⬅️ [[5 · Paiements, livraison, taxes|Lecon-5-Paiements-livraison-taxes]] · ➡️ [[7 · Tester et lancer|Lecon-7-Tester-et-lancer]]</p></body></html><!--EndFragment-->
 </body>
 </html>
